@@ -1,0 +1,9 @@
+{
+    "url": "https://bugbounty.ospfteam.xyz/test.yaml",
+    "urls": [
+        {
+            "url": "https://bugbounty.ospfteam.xyz/test.yaml",
+            "name": "Foo"
+        }
+    ]
+}
