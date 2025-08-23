@@ -1,8 +1,8 @@
 {
-    "url": "https://bugbounty.ospfteam.xyz/test.yaml",
+    "url": "https://soufiane27-mlk.github.io/swagger-ui-xss/test.yaml",
     "urls": [
         {
-            "url": "https://bugbounty.ospfteam.xyz/test.yaml",
+            "url": "https://soufiane27-mlk.github.io/swagger-ui-xss/test.yaml",
             "name": "Foo"
         }
     ]
